@@ -19,7 +19,7 @@ A single-page resume website built using pure HTML to demonstrate semantic struc
   
 -Instructions:
 #clone the file
-  -git clone https://github.com/your-username/repo-name.git
+  -git clone https://github.com/anubha45/resume.git
 #open in browser
   -open resume.html
   
